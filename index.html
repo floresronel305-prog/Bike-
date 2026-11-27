@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VELOUR | Premium Cycling Components</title>
+<meta name="description" content="VELOUR: precision drivetrain, brake, suspension and wheel components for every ride. Demo storefront.">
+<meta property="og:title" content="VELOUR | Engineered for every ride.">
+<meta property="og:description" content="Premium cycling components marketplace (demo).">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#shop">Skip to products</a>
+<div class="demo-bar">Demo storefront: sample listings, no real orders or payments. Brands shown are not affiliated with VELOUR.</div>
+<header id="top" class="hdr">
+  <a class="logo" href="#top" aria-label="VELOUR home">VELOUR</a>
+  <button class="icon-btn menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main">
+    <a href="#top">Home</a><a href="#shop">Shop</a><a href="#collections">Collections</a><a href="#about">About</a><a href="#contact">Contact</a>
+  </nav>
+  <div class="hdr-actions">
+    <button class="icon-btn" id="wishBtn" aria-label="Show wishlist">Wishlist <span id="wishCount">0</span></button>
+    <button class="icon-btn" id="cartBtn" aria-label="Open shopping bag">Bag <span id="cartCount">0</span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-text">
+    <h1>Engineered for every ride.</h1>
+    <p>Discover precision components, trusted cycling brands, and premium equipment built for every adventure.</p>
+    <div class="btns"><a class="btn primary" href="#shop">Shop components</a><a class="btn" href="#collections">Explore collection</a></div>
+  </div>
+  <svg class="hero-art" viewBox="0 0 300 300" role="img" aria-label="Line drawing of a chainring"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="150" cy="150" r="130"/><circle cx="150" cy="150" r="40"/><circle cx="150" cy="150" r="100" stroke-dasharray="5 7"/><path d="M150 110V20M150 190v90M110 150H20M190 150h90M122 122L58 58M178 178l64 64M178 122l64-64M122 178L58 242"/></g></svg>
+</section>
+
+<section id="collections" class="wrap">
+  <h2>Collections</h2>
+  <div class="coll" id="collGrid"></div>
+</section>
+
+<section id="shop" class="wrap">
+  <h2>Shop components</h2>
+  <div class="tools">
+    <label class="sr" for="q">Search</label>
+    <input id="q" type="search" placeholder="Search name, brand, category or SKU" autocomplete="off">
+    <label class="sr" for="cat">Category</label><select id="cat"></select>
+    <label class="sr" for="brand">Brand</label><select id="brand"></select>
+    <label class="sr" for="sort">Sort</label>
+    <select id="sort"><option value="rec">Recommended</option><option value="new">Newest</option><option value="lo">Price: low to high</option><option value="hi">Price: high to low</option><option value="az">Name</option></select>
+    <label class="chk"><input type="checkbox" id="stock"> In stock only</label>
+    <button class="btn" id="clear">Clear filters</button>
+  </div>
+  <p id="count" role="status"></p>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section id="about" class="wrap narrow">
+  <h2>About VELOUR</h2>
+  <p>VELOUR is built for riders who value precision, quality and dependable components. Our standard: clear specifications, honest availability, and support that answers questions before you buy.</p>
+  <h3>FAQ</h3>
+  <details><summary>Are these real products?</summary><p>No. This is a demo with sample data. Specifications, prices and stock are placeholders.</p></details>
+  <details><summary>Shipping and returns?</summary><p>Placeholder: policies will be published when the store goes live.</p></details>
+</section>
+
+<section id="contact" class="wrap narrow">
+  <h2>Contact</h2>
+  <form id="contactForm" novalidate>
+    <label for="cn">Name</label><input id="cn" required>
+    <label for="ce">Email</label><input id="ce" type="email" required>
+    <label for="cm">Message</label><textarea id="cm" rows="4" required></textarea>
+    <p class="err" id="cerr" role="alert"></p>
+    <button class="btn primary">Send message</button>
+    <p class="note">Demo only: messages are not sent anywhere.</p>
+  </form>
+</section>
+</main>
+<footer class="ftr">VELOUR. Engineered for every ride. Email: hello@example.com | Phone: +63 000 000 0000</footer>
+
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="drawer" aria-label="Shopping bag" aria-hidden="true">
+  <div class="drawer-h"><h2 id="drawerTitle">Bag</h2><button class="icon-btn" id="closeDrawer">Close</button></div>
+  <div id="drawerBody"></div>
+</aside>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle" hidden></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>
